@@ -1,3 +1,3 @@
 Welcome to the Structures wiki!
 
-# [ETL](./etl)
+# [ETL](./ETL)
