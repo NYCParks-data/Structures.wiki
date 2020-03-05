@@ -10,9 +10,9 @@ The Structures Database or structuresdb was created in order to receive input da
 |sp_i_tbl_delta_structures_archive|This stored procedure creates a snapshot of all records from the tbl_delta_structures table.|
 |sp_i_tbl_duplicate_review|description|
 |sp_i_tbl_overlap_exceptions|description|
-|sp_m_tbl_doitt_structures|description|
-|sp_m_tbl_parks_structures|description|
-|tbl_audit_structures|description|
+|sp_m_tbl_doitt_structures|This table merges the source table (DoITT Buildings) with the target table (tbl_doitt_structures) in structuresdb performing updates, inserts and deletes records as required.|
+|sp_m_tbl_parks_structures|This table merges the source table (ParksGIS structures) with the target table (tbl_parks_structures) in structuresdb performing updates, inserts and deletes records as required.|
+|tbl_audit_structures|This table tracks the life-cycle of a particular structure through the structuresdb ETL. This is important for understanding how a structure made it to a particular table and whether the correct exception handling has been implemented.|
 |tbl_check_structures|This table contains records that were matched between Parks structures and DoITT fooprints. Records are in this table if they matched on doitt_id and had attribute or geometry changes or if geometric or spatial overlap between structures was validated.|
 |tbl_compare_delta_parks|This table contains records that  a snapshot of all historic records from the tbl_delta_parks table.|
 |tbl_delta_structures|This table contains a snapshot of all historic records from the tbl_delta_parks table.|
