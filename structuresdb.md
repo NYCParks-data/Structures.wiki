@@ -1,3 +1,8 @@
+# [Structures Wiki Home](./home)
+# [ETL](./ETL)
+
+
+
 The Structures Database or structuresdb was created in order to receive input data sets, apply database constraint and relationships, apply business rules and create processed output that will be sent back to the NYC Parks source systems.
 
 |SQL Object Name|SQL Object Description|
