@@ -1,5 +1,5 @@
 Welcome to the Structures wiki!
 
-# [ETL](/ETL)
+# [ETL](wiki/ETL)
 
 # [structuresdb](./structuresdb)
