@@ -1,6 +1,6 @@
 # [Structures Wiki Home](./home)
 # [ETL](./ETL)
-# [human review process](./Human-Review-Process)
+# [Human Review Process](./Human-Review-Process)
 
 
 
