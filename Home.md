@@ -4,7 +4,7 @@ Welcome to the Structures wiki!
 
 # [structuresdb](./structuresdb)
 
-# [human review process](./Human-Review-Process)
+# [Human Review Process](./Human-Review-Process)
 
 # Structures
 This project updates attributes in the NYC Parks **[ParksGIS].[DPR].[Structure]** dataset and its related tables by pulling values from 
