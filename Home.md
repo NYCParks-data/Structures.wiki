@@ -65,7 +65,6 @@ Structures
  
 ### NYC Planning
 [Geosupport](https://geoservice.planning.nyc.gov/)
-- Presumably this only available to New York City Agencies Only
 - [Function BIN Documentation](https://geoservice.planning.nyc.gov/FunctionBIN)
 - [Function 1B Documentation](https://geoservice.planning.nyc.gov/Function1B)
 - [Related GOAT Documentation](http://a030-goat.nyc.gov/goat)
