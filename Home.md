@@ -1,11 +1,5 @@
 Welcome to the Structures wiki!
 
-# [ETL](wiki/ETL)
-
-# [structuresdb](./structuresdb)
-
-# [Human Review Process](./Human-Review-Process)
-
 # Structures
 This project updates attributes in the NYC Parks **[ParksGIS].[DPR].[Structure]** dataset and its related tables by pulling values from 
 authoritative sources outside of the agency. Currently, the following fields are updated in the ParksGIS Structure layer weekly 
