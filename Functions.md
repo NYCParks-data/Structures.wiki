@@ -1,0 +1,1 @@
+**fn_STFuzzyEquals(@shape1, @shape2, @tolerance)** -
