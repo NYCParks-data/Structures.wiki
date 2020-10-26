@@ -81,4 +81,3 @@ Structures
 | **Alteration_Year**  |                                   |          | Yes    |DoITT               |
 | **Construction_Year**|The year construction of the building was completed.Originally this column was populated using the Department of Finance Real Property Assessment Database (RPAD). Beginning in 2017 this will be the first year the completed structure is visible in available orthoimagery. Records where this is zero or NULL mean that this information was not available.|          | Yes    |DoITT               |
 | **Demolition_Year**  |                                   |          | Yes    |DoITT               |
-
