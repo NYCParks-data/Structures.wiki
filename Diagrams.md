@@ -1,7 +1,7 @@
 | Procedure or Triggers | Diagram Link |
 |-----------------------|--------------|
 |Overall Diagram, most stored procedures and triggers |[Overall Diagram](!/images/Structures_Technical_Process.svg)|
-|<ul><li>trg_ai_tbl_sla_season</li><li>trg_ai_tbl_sla_season_change</li><li>trg_ii_tbl_ref_season_definition</li><li>sp_u_tbl_sla_season</li></ul>|[Diagram 1](https://github.com/NYCParks-data/SLADB/blob/master/images/diagram1.png)|
+|sp_m_tbl_park_structures|[Diagram 1](https://github.com/NYCParks-data/Structures/blob/main/sp_m_tbl_park_structures.png)|
 |<ul><li>trg_fu_tbl_sla_season</li><li>sp_u_tbl_sla_season</li><li>sp_m_tbl_sla_season_date</li><li>sp_u_tbl_unit_sla_season</li><li>trg_fu_tbl_unit_sla_season</li></ul>|[Diagram 2](https://github.com/NYCParks-data/SLADB/blob/master/images/diagram2.png)|
 |<ul><li>sp_m_tbl_sla_season_date</li></ul>|[Diagram 3](https://github.com/NYCParks-data/SLADB/blob/master/images/diagram3.png)|
 |<ul><li>sp_m_tbl_ref_unit</li><li>trg_au_tbl_ref_unit</li><li>sp_u_tbl_unit_sla_season</li><li>trg_fu_tbl_unit_sla_season</li></ul>|[Diagram 4](https://github.com/NYCParks-data/SLADB/blob/master/images/diagram4.png)|
