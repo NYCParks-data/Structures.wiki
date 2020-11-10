@@ -1,3 +1,5 @@
+|Structure Form|Form Description|
+|--------------|----------------|
 |Air-Supported|A structure consisting of skin diaphragms made of flexible material, which achieves its shape, support, and stability from internal air pressure.|
 |Amusement Device|A mechanically operated device or structure, open to the public, used to convey persons in any direction as a form of amusement.
 |Animal Enclosure||	
