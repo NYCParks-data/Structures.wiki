@@ -7,6 +7,7 @@
 - has ceilings, floors, walls, windows
 - not an equipment vault
 - not necessarily open to the public"|
+
 |Greenhouse||	
 |Parking Garage|A structure open to the outdoors fifty percent or more on two or more sides of each story, used for the parking of motor vehicles.|
 |Shell|A structure consisting of a curved or folded slab whose thickness is small compared to its other dimensions, and which is characterized by its three dimensional loadcarrying behavior. The term shall include those forms of construction that approximate slab surfaces, such as lamellas and lattices.|
