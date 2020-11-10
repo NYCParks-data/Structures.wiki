@@ -1,5 +1,36 @@
 | Column Name  | Column Description |
 | ------------- | ------------- |
+|Accessible|Whether the building as whole is ADA accessible|
+|AMPSsync|Whether the record needs to be pushed into AMPS|
+|AMPSSyncDate||	
+|AMPStype|The type of AMPS object. Never edited through GIS after object exists in AMPS.|
+|Borough||	
+|Class|The AMPS object class; always BUILDING. Never edited through GIS after object exists in AMPS.|
+|ClassOrg|The class organization in AMPS; always NYCPARKS. Never edited through GIS after object exists in AMPS.|
+|ComfortStation3|Whether the building is identified as a Comfort Station for M&O.|
+|Created_Date|The date the feature was created in Parks GIS.|
+|Created_User|The username of the person who created the feature in IT/GIS.|
+|Criticality_Class|"The importance of a structure to NYC Parks operations."|
+|Department|The Parks maintenance district with which the asset is maintained. Not geographically based.|
+|Description|The description of the structure so that it can be identified in the field. Typically the building name|
+|FeatureStatus|The status of the building in Parks GIS.|
+|GISobjID|The unique identifier tying the feature to an AMPS object. Never edited through GIS.|
+|gispropnum||	
+|GlobalID|The unique ESRI identifier of the feature.|
+|Last_Edited_Date|The date the feature was last edited.|
+|Last_Edited_User|The username of the last person who edited the feature geometry or attributes.|
+|Location|The location of the structure; typically the cross streets. Limited to 80 characters|
+|Maint_By|The party responsible for the general maintenance of the structure.|
+|Maint_By_Spec|The specific party responsible for general maintenance of the structure. Only filled in if Other is selected in Maint_By|
+|ObjectID|Critical attribute for ESRI|
+|Organization|Always NYCPARKS. Never edited through GIS after object exists in AMPS.|
+|ParentID|The ID of the parent object this object is within. Generated based on geographic location in most cases.|
+|ParenttOrg|The parent organization; always NYCPARKS. Never edited through GIS after object exists in AMPS.|
+|SDE_State_ID|Some ESRI thing.|
+|Shape|The WKB representation of the geometry.|
+|Site_Name|Name of park property or portion of a property.|
+|Status|The status of the AMPS object. Never edited through GIS after object exists in AMPS.|
+|StatusChangeDate|Date geometry and attributes are retired.|
 |System|Unique ID for the structure. To avoid the use of reserved words, it is referred to as parks_id in structuresdb.|
 |BIN|The Building Identification Number.|
 |BBL|The Borough Block and Lot identification number.|
