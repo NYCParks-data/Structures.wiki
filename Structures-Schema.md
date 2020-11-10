@@ -47,4 +47,4 @@
 |Floors_Below_Grade|The number of stories of the structure below grade or ground level.|NYC Parks|
 |FEMA_Risk|Flood insurance rates for the National Flood Insurance Program (NFIP), managed by the Federal Emergency Management Agency (FEMA), vary depending on your property’s flood zone, its height above sea level, and your building’s characteristics. In New York City, there are three different flood zones that determine these rates: VE, AE and X.||
 |NFIP_Policy_Number|National Flood Insurance Policy Number|NYC Parks|
-|Est_SqFeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable).|NYC Parks|
+|Est_SqFeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
