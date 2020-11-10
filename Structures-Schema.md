@@ -10,7 +10,7 @@
 |ComfortStation3|Whether the building is identified as a Comfort Station for M&O.|
 |Created_Date|The date the feature was created in Parks GIS.|
 |Created_User|The username of the person who created the feature in IT/GIS.|
-|Criticality_Class|"The importance of a structure to NYC Parks operations."|
+|Criticality_Class|The classification of a structure in relation the Continuity of Operations Planning (COOP), Executive Order 107 of 2007.|
 |Department|The Parks maintenance district with which the asset is maintained. Not geographically based.|
 |Description|The description of the structure so that it can be identified in the field. Typically the building name|
 |FeatureStatus|The status of the building in Parks GIS.|
