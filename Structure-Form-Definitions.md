@@ -4,9 +4,9 @@
 |Amusement Device|A mechanically operated device or structure, open to the public, used to convey persons in any direction as a form of amusement.
 |Animal Enclosure||	
 |Building|"An enclosed structure with at least one non-utility function that includes service equipment therein.
-- has ceilings, floors, walls, windows
-- not an equipment vault
-- not necessarily open to the public"|
+-has ceilings, floors, walls, windows
+-not an equipment vault
+-not necessarily open to the public"|
 
 |Greenhouse||	
 |Parking Garage|A structure open to the outdoors fifty percent or more on two or more sides of each story, used for the parking of motor vehicles.|
