@@ -24,7 +24,7 @@
 |Trades Shop||
 |Visitor Center|Environmental education facility with limited programming space and amenities.|
 
-
+**Form -** The shape or configuration of a structure. This can be a one to many relationship, that is one structure can have one or more forms.
 
 |Structure Form|Form Description|
 |--------------|----------------|
