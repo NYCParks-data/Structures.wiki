@@ -2,7 +2,7 @@
 |-----------|------------------|
 |BIN|The Building Identification Number. Foreign Key.|
 |Boro_Code|The Borough Code for the given BIN|
-|Address_Type	The Building Identification Number. Foreign Key.|
+|Address_Type||
 |Low_House_Num|Low house number of address|
 |High_House_Num|High house number of address|
 |Norm_Street_Name|Street Name (Principal Street Name). Based on seven digit street code (BSC7).|
