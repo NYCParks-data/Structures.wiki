@@ -12,4 +12,4 @@ This table contains attributes that are managed by OMP for the purposes of the P
 |Site_Name|Description of park property or portion of property location|
 |Site_Location|Description of park property or portion of property location|
 |Sub_Category|Property rating sub-category for Parks Inspection Program|
-|System|Foreign key: Unique ID for the structure|
+|System|Foreign key: Unique NYC Parks ID for the structure|
