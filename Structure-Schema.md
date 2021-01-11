@@ -31,7 +31,7 @@
 |Site_Name|Name of park property or portion of a property.|NYC Parks|
 |Status|The status of the AMPS object. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |StatusChangeDate|Date geometry and attributes are retired.|NYC Parks|
-|System|Unique ID for the structure. To avoid the use of reserved words, it is referred to as parks_id in structuresdb.|NYC Parks|
+|System|Foreign key: Unique NYC Parks ID for the structure. To avoid the use of reserved words, it is referred to as parks_id in structuresdb.|NYC Parks|
 |BIN|The Building Identification Number.|NYC DoITT/NYC Planning|
 |BBL|The Borough Block and Lot identification number.|NYC DoITT/NYC Planning|
 |Construction_Year|The year construction of the building was completed. Originally this column was populated using the Department of Finance Real Property Assessment Database (RPAD). Beginning in 2017 this will be the first year the completed structure is visible in available orthoimagery. Records where this is zero or NULL mean that this information was not available.|NYC DoITT/NYC Planning|
