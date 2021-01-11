@@ -7,4 +7,4 @@
 |created_user||
 |created_date||
 |last_edited_user||
-|last_edited_date||
+|last_edited_date|The date the feature was last edited.|
