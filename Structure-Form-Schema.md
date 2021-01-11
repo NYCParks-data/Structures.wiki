@@ -2,7 +2,7 @@
 |-----------|------------------|
 |Objectid|The Building Identification Number. Foreign Key.|
 |System|Foreign key: Unique NYC Parks ID for the structure|
-|StructureForm|The Building Identification Number. Foreign Key.|
+|StructureForm|The shape or configuration of a structure.|
 |SDE_State||
 |created_user||
 |created_date||
