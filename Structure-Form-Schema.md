@@ -5,6 +5,6 @@
 |StructureForm|The shape or configuration of a structure.|
 |SDE_State||
 |created_user||
-|created_date||
+|created_date|The date the feature was created.|
 |last_edited_user|The username of the last person who edited the feature geometry or attributes.|
 |last_edited_date|The date the feature was last edited.|
