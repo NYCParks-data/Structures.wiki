@@ -6,5 +6,5 @@
 |SDE_State||
 |created_user||
 |created_date||
-|last_edited_user||
+|last_edited_user|The username of the last person who edited the feature geometry or attributes.|
 |last_edited_date|The date the feature was last edited.|
