@@ -8,8 +8,8 @@
 |Class|The AMPS object class; always BUILDING. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |ClassOrg|The class organization in AMPS; always NYCPARKS. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |ComfortStation3|Whether the building is identified as a Comfort Station for M&O.|NYC Parks|
-|Created_Date|The date the feature was created in Parks GIS.|NYC Parks|
-|Created_User|The username of the person who created the feature in IT/GIS.|NYC Parks|
+|Created_Date|The date the feature was created.|NYC Parks|
+|Created_User|The username of the person who created the feature.|NYC Parks|
 |Criticality_Class|The classification of a structure in relation the Continuity of Operations Planning (COOP), Executive Order 107 of 2007.|NYC Parks|
 |Department|The Parks maintenance district with which the asset is maintained. Not geographically based.|NYC Parks|
 |Description|The description of the structure so that it can be identified in the field. Typically the building name|NYC Parks|
