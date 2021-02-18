@@ -8,7 +8,7 @@
 |classorg|The class organization in AMPS; always NYCPARKS. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |created_date|The date the feature was created.|NYC Parks|
 |created_user|The username of the person who created the feature.|NYC Parks|
-|criticality_class|The classification of a structure in relation the Continuity of Operations Planning (COOP), Executive Order 107 of 2007.|NYC Parks|
+|criticalityclass|The classification of a structure in relation the Continuity of Operations Planning (COOP), Executive Order 107 of 2007.|NYC Parks|
 |department|The Parks maintenance district with which the asset is maintained. Not geographically based.|NYC Parks|
 |description|The description of the structure so that it can be identified in the field. Typically the building name|NYC Parks|
 |featurestatus|The status of the building in Parks GIS.|NYC Parks|
@@ -19,8 +19,8 @@
 |last_edited_date|The date the feature was last edited.|NYC Parks|
 |last_edited_user|The username of the last person who edited the feature geometry or attributes.|NYC Parks|
 |location|The location of the structure; typically the cross streets.|NYC Parks|
-|maint_by|The party responsible for the general maintenance of the structure.|NYC Parks|
-|maint_by_spec|The specific party responsible for general maintenance of the structure. Only filled in if Other is selected in Maint_By|NYC Parks|
+|maintby|The party responsible for the general maintenance of the structure.|NYC Parks|
+|maintbyspec|The specific party responsible for general maintenance of the structure. Only filled in if Other is selected in Maint_By|NYC Parks|
 |organization|Always NYCPARKS. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |parentid|The ID of the parent object this object is within. Generated based on geographic location in most cases.|NYC Parks|
 |parentorg|The parent organization; always NYCPARKS. Never edited through GIS after object exists in AMPS.|NYC Parks|
@@ -37,8 +37,8 @@
 |doitt_source|An indicator of whether the DOITT_ID is present in the historic or current DOITT Buildings feature class.|NYC DoITT|
 |ground_elevation|Lowest Elevation at the building ground level. Calculated from LiDAR or photogrammetrically.|NYC DoITT|
 |height_roof|Building Height is calculated as the difference from the building elevation from the Elevation point feature class and the elevation in the interpolated TIN model. This value then is the height of the roof above the ground elevation, NOT its height above sea level.|NYC DoITT|
-|co_status|The Certificate of Occupancy Status of the structure.|NYC Parks|
-|commission_date|The date on which the structure was constructed.|NYC Parks|
+|costatus|The Certificate of Occupancy Status of the structure.|NYC Parks|
+|commissiondate|The date on which the structure was constructed.|NYC Parks|
 |aims_number|NYC is required to have all assets inspected once every 4 years that have a replacement value of $10M or more and a remaining useful life of 10 or more years. Links to an ID managed OMB.|NYC Parks|
 |floors_above_grade|The number of stories of the structure above grade or ground level.|NYC Parks|
 |floors_below_grade|The number of stories of the structure below grade or ground level.|NYC Parks|
