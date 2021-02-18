@@ -24,7 +24,7 @@
 |organization|Always NYCPARKS. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |parentid|The ID of the parent object this object is within. Generated based on geographic location in most cases.|NYC Parks|
 |parentorg|The parent organization; always NYCPARKS. Never edited through GIS after object exists in AMPS.|NYC Parks|
-|sde_state_id|Some ESRI thing.|NYC Parks|
+|sde_state_id|An integer value used in the versioning of the table.|NYC Parks|
 |shape|The WKB representation of the geometry.|NYC Parks or NYC DoITT|
 |status|The status of the AMPS object. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |system|Foreign key: Unique NYC Parks ID for the structure. To avoid the use of reserved words, it is referred to as parks_id in structuresdb.|NYC Parks|
