@@ -8,3 +8,7 @@
 |LM_Last_Action|The last action taken|
 |LM_DesDate|The date of designation|
 |LM_CalDate|The date of calendaring. (Note that this was not tracked until the 1990's)|
+|created_date|The date the feature was created.|NYC Parks|
+|created_user|The username of the person who created the feature.|NYC Parks|
+|last_edited_date|The date the feature was last edited.|NYC Parks|
+|last_edited_user|The username of the last person who edited the feature geometry or attributes.|NYC Parks|
