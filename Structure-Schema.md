@@ -15,6 +15,7 @@
 |featurestatuschangedate|The last date on which the featurestatus was updated.|NYC Parks|
 |gisobjid|The unique identifier tying the feature to an AMPS object. Never edited through GIS.|NYC Parks|
 |gispropnum||NYC Parks|	
+|omppropid||NYC Parks|	
 |globalid|The unique ESRI identifier of the feature.|NYC Parks|
 |last_edited_date|The date the feature was last edited.|NYC Parks|
 |last_edited_user|The username of the last person who edited the feature geometry or attributes.|NYC Parks|
