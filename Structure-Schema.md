@@ -41,9 +41,9 @@
 |costatus|The Certificate of Occupancy Status of the structure.|NYC Parks|
 |commissiondate|The date on which the structure was constructed.|NYC Parks|
 |aims_number|NYC is required to have all assets inspected once every 4 years that have a replacement value of $10M or more and a remaining useful life of 10 or more years. Links to an ID managed OMB.|NYC Parks|
-|floors_above_grade|The number of stories of the structure above grade or ground level.|NYC Parks|
-|floors_below_grade|The number of stories of the structure below grade or ground level.|NYC Parks|
-|nfip_policy_number|National Flood Insurance Policy Number|NYC Parks|
+|floorsabovegrade|The number of stories of the structure above grade or ground level.|NYC Parks|
+|floorsbelowgrade|The number of stories of the structure below grade or ground level.|NYC Parks|
+|nfippolicynumber|National Flood Insurance Policy Number|NYC Parks|
 |estsqfeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
 |actualsqfeetabovegrade||NYC Parks|
 |actualsqfeetbelowgrade||NYC Parks|
