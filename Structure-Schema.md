@@ -1,6 +1,6 @@
 | Column Name  | Column Description |Source|
 | ------------- | ------------- |----------|
-|ObjectID|Critical attribute for ESRI|NYC Parks|
+|objectid|A unique, not null integer field used to uniquely identify a row|NYC Parks|
 |accessible|Whether the building as whole is ADA accessible|NYC Parks|	
 |ampstype|The type of AMPS object. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |borough||NYC Parks|	
@@ -28,20 +28,21 @@
 |shape|The WKB representation of the geometry.|NYC Parks or NYC DoITT|
 |status|The status of the AMPS object. Never edited through GIS after object exists in AMPS.|NYC Parks|
 |system|Foreign key: Unique NYC Parks ID for the structure. To avoid the use of reserved words, it is referred to as parks_id in structuresdb.|NYC Parks|
-|bin|The Building Identification Number.|NYC DoITT/NYC Planning|
-|bbl|The Borough Block and Lot identification number.|NYC DoITT/NYC Planning|
-|construction_year|The year construction of the building was completed. Originally this column was populated using the Department of Finance Real Property Assessment Database (RPAD). Beginning in 2017 this will be the first year the completed structure is visible in available orthoimagery. Records where this is zero or NULL mean that this information was not available.|NYC DoITT/NYC Planning|
-|demolition_year|The year the building has been demolished.|NYC DoITT/NYC Planning|
-|doitt_id|Unique identifier assigned by DOITT.|NYC DoITT/NYC Planning|
-|doitt_source|An indicator of whether the DOITT_ID is present in the historic or current DOITT Buildings feature class.|NYC DoITT/NYC Planning|
-|ground_elevation|Lowest Elevation at the building ground level. Calculated from LiDAR or photogrammetrically.|NYC DoITT/NYC Planning|
-|height_roof|Building Height is calculated as the difference from the building elevation from the Elevation point feature class and the elevation in the interpolated TIN model. This value then is the height of the roof above the ground elevation, NOT its height above sea level.|NYC DoITT/NYC Planning|
+|bin|The Building Identification Number.|NYC DoITT|
+|bbl|The Borough Block and Lot identification number.|NYC DoITT|
+|construction_year|The year construction of the building was completed. Originally this column was populated using the Department of Finance Real Property Assessment Database (RPAD). Beginning in 2017 this will be the first year the completed structure is visible in available orthoimagery. Records where this is zero or NULL mean that this information was not available.|NYC DoITT|
+|demolition_year|The year the building has been demolished.|NYC DoITT|
+|alteration_year|The year the building was last altered.|NYC DoITT|
+|doitt_id|Unique identifier assigned by DOITT.|NYC DoITT|
+|doitt_source|An indicator of whether the DOITT_ID is present in the historic or current DOITT Buildings feature class.|NYC DoITT|
+|ground_elevation|Lowest Elevation at the building ground level. Calculated from LiDAR or photogrammetrically.|NYC DoITT|
+|height_roof|Building Height is calculated as the difference from the building elevation from the Elevation point feature class and the elevation in the interpolated TIN model. This value then is the height of the roof above the ground elevation, NOT its height above sea level.|NYC DoITT|
 |co_status|The Certificate of Occupancy Status of the structure.|NYC Parks|
 |commission_date|The date on which the structure was constructed.|NYC Parks|
 |aims_number|NYC is required to have all assets inspected once every 4 years that have a replacement value of $10M or more and a remaining useful life of 10 or more years. Links to an ID managed OMB.|NYC Parks|
 |floors_above_grade|The number of stories of the structure above grade or ground level.|NYC Parks|
 |floors_below_grade|The number of stories of the structure below grade or ground level.|NYC Parks|
 |nfip_policy_number|National Flood Insurance Policy Number|NYC Parks|
-|Est_SqFeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
+|est_sqfeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
 |actualsqfeetabovegrade||NYC Parks|
 |actualsqfeetbelowgrade||NYC Parks|
