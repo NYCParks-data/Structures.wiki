@@ -31,3 +31,6 @@
 |Sanitation_District|The DSNY Sanitation District|
 |Sanitation_Recycling|The DSNY Recycling Schedule|
 |Sanitation_Reg_Pickup|The DSNY Regular Trash Schedule|
+|Address_ID||
+|official_address||
+|posted_address||
