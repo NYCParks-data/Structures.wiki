@@ -44,7 +44,7 @@
 |floors_above_grade|The number of stories of the structure above grade or ground level.|NYC Parks|
 |floors_below_grade|The number of stories of the structure below grade or ground level.|NYC Parks|
 |nfip_policy_number|National Flood Insurance Policy Number|NYC Parks|
-|est_sqfeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
+|estsqfeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
 |actualsqfeetabovegrade||NYC Parks|
 |actualsqfeetbelowgrade||NYC Parks|
 |jurisdiction||NYC Parks|
