@@ -47,3 +47,5 @@
 |est_sqfeet|The estimated square footage of the structure. Calculated by multiplying the area of the building footprint by the height of the roof (if applicable) divided by 10 (the approximate height of one story).|NYC Parks|
 |actualsqfeetabovegrade||NYC Parks|
 |actualsqfeetbelowgrade||NYC Parks|
+|jurisdiction||NYC Parks|
+|comments|Comments unrelated to a particular structure that don't necessarily relate to other data captured.|NYC Parks|
