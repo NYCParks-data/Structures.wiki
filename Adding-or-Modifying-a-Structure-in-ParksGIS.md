@@ -6,6 +6,8 @@
 
 ## Submit a City Street Center Line (CSCL) Ticket
 - In the event that a structure doesn't exist in the DoITT building footprints dataset, then you will need to submit a CSCL ticket through DoITTs ticketing system. 
+>- Make sure to provide an image of the structure if you have one and additional information to help DoITT determine where and how to draw the structure.
+- Once DoITT has completed the ticket you can go to the "Adding a Structure to ParksGIS that exists in DoITT" section.
 
 ## Updating an existing Structure to ParksGIS
 - I submitted a GIS change request that I wanted to flag because it is yet another structure that was added via the CSCL ticket process and leverages the structures process. Ideally in ParksGIS we could add a SYSTEM identifier, the doitt_id = 1293427 and a generic geometry. The rest of the information (including the actual geometry) should be pushed into production structures the Sunday following its addition into the system.
